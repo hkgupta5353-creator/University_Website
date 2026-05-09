@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Register</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #f0f2f5;">
+	<form action="#" method="POST" enctype="multipart/form-data">
+		<h2 class="full" style="text-align: center; margin-top: 0;">Student Registration</h2>
+		<input name="firstName" placeholder="First Name" required>
+		<input name="lastName" placeholder="Last Name" required>
+		<input name="rollno" placeholder="Roll No." required>
+		<input type="email" name="email" placeholder="Email" required>
+		<input type="tel" name="contact" placeholder="Contact No." required>
+		<input name="parentName" placeholder="Parent's Name" required>
+		<select name="branch" class="full" required>
+			<option value="">Select Branch...</option>
+			<option>CSE</option><option>IT</option><option>AET</option><option>ECE</option><option>BT</option>
+		</select>
+		<textarea name="address" class="full" rows="3" placeholder="Full Address" required></textarea>
+		<label class="full" style="font-size: 14px; color: #555;">Upload Photo: 
+			<input type="file" name="pic" accept="image/*" required style="margin-top: 5px;">
+		</label>
+		<button type="submit" class="full">Submit</button>
+	</form>
+</body>
+</html>
