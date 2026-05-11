@@ -170,3 +170,108 @@ header p { color: #888; margin: 5px 0; }
 .cb:hover img {
     transform: scale(1.05);
 }
+/* --- People Table Styling --- */
+.table-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+.people-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.people-table th {
+    background: #333;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.people-table td {
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+    vertical-align: top;
+}
+
+.profile-pic {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%; /* Makes the image circular */
+    object-fit: cover;
+    border: 3px solid #3498db;
+}
+
+.people-table h3 {
+    margin: 0 0 5px 0;
+    color: #2c3e50;
+}
+
+.people-table p {
+    margin: 5px 0;
+    color: #666;
+    line-height: 1.4;
+}
+/* --- Utilities Page Styling --- */
+.utility-container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 0 20px;
+    font-family: sans-serif;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.download-section h2 {
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    margin-top: 40px;
+    font-size: 1.4rem;
+}
+
+.download-list {
+    list-style: none;
+    padding: 0;
+}
+
+.download-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    transition: background 0.3s;
+}
+
+.download-list li:hover {
+    background: #f8f9fa;
+}
+
+.download-list span {
+    font-weight: 500;
+    color: #444;
+}
+
+.btn-download {
+    background: #27ae60;
+    color: white;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    transition: background 0.3s;
+}
+
+.btn-download:hover {
+    background: #219150;
+    text-decoration: none;
+}
